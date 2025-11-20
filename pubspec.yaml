@@ -1,0 +1,44 @@
+name: beautyfetch
+description: "BeautyFetch - Mobile Beauty Supply Delivery App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Keep Cupertino icons if you want to use iOS-style icons in the UI
+  cupertino_icons: ^1.0.8
+  # Preferred WebView with extended APIs
+  flutter_inappwebview: ^6.0.0
+  # Connectivity for offline detection
+  connectivity_plus: ^5.0.0
+  # Optional refresh package (InAppWebView also provides a PullToRefreshController)
+  pull_to_refresh: ^2.0.0
+  # Push notifications - disabled to fix iOS build issues
+  # firebase_messaging: ^14.0.0
+  # Local notifications
+  flutter_local_notifications: ^17.0.0
+  # Sharing
+  share_plus: ^7.0.0
+  # Open external links
+  url_launcher: ^6.1.10
+  # Device info if needed for JS bridge/UUID
+  device_info_plus: ^9.0.2
+
+  # Removed webview_flutter in favor of flutter_inappwebview
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/offline.html
+    - assets/images/
